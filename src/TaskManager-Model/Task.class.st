@@ -16,6 +16,11 @@ Class {
 	#package : 'TaskManager-Model'
 }
 
+{ #category : 'actions' }
+Task >> complete [ 
+	status := #done 
+]
+
 { #category : 'accessing' }
 Task >> description [
 
@@ -63,6 +68,11 @@ Task >> priority [
 Task >> priority: anObject [
 
 	priority := anObject
+]
+
+{ #category : 'actions' }
+Task >> start [
+	status := #inProgress
 ]
 
 { #category : 'accessing' }
